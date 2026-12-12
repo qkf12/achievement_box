@@ -81,7 +81,6 @@ pip install PyQt5
 
 启动脚本按四个位置找 `pythonw`：项目内 `runtime\python\pythonw.exe` → 豆包沙箱 `sandbox_runtime\bases\*` → 豆包沙箱 `sandbox_envs_dir\envs\*` → 系统 PATH。因为用 `pythonw` 静默启动，看不到报错，**出错请看同目录 `pet_error.log`**。
 
-> ⚠️ **立绘没有随仓库提交**。`config.PET_IMAGE` 指向 `bot/20191004171431_tloju.jpg`，仓库里没有这张图，`assets/` 下也没有生成好的 `asuka_pet.png`。不放图的话窗口会起来但画不出形象。放一张竖版图到 `bot/` 目录、命名对上即可，首次启动会自动裁切并缓存成 `assets/asuka_pet.png`。
 
 **加一个工具**：在 `tools/` 下继承 `BaseTool`，写好 `name` / `icon` / `get_widget()`，再在工程内的 `tools/__init__.py` 里注册进 `TOOL_REGISTRY`；需要时重写 `on_show` / `on_hide` / `on_close` / `refresh`。
 
@@ -178,21 +177,6 @@ GET http://127.0.0.1:8000/weather?city=110000&extensions=base
 
 ---
 
-## 资料留存
-
-不是代码，是「换机还想装、以后还想再看一眼」的东西。
-
-| 目录 | 内容 |
-| --- | --- |
-| `ladder/` | Clash Verge 2.5.2 x64 安装包，44.8 MB，占了仓库九成体积 |
-| `截图工具/` | Snipaste，地址记在 `浏览器地址.txt`（原文少了冒号，应为 `https://zh.snipaste.com`） |
-| `自动化测试/` | Allure 报告工具：`allure --version` 显示 2.46.1 的截图 + [GitHub releases](https://github.com/allure-framework/allure2/releases) |
-| `类似postman的发送请求工具/` | Insomnia 13.2.0 界面截图 |
-| `qq企鹅/` | B 站视频截图：GitHub 开源项目 `qqpet`（QQ 宠物复刻版，Electron + TypeScript） |
-| `ai制作网页新思路/` | B 站视频截图：Chrome 团队的 Modern Web Guidance，给编程 Agent 的前端规范 |
-| `生图生视频idea/` | 短视频截图：ArtCraft，号称 62 个模型的 AI 创作 IDE |
-
----
 
 ## 技术栈
 
